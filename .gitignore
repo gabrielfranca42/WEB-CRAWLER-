@@ -1,0 +1,57 @@
+# =========================
+# Segredos e Credenciais
+# =========================
+.env
+*.env
+application-secret.properties
+application-secret.yml
+
+# =========================
+# Node.js (Crawler Worker)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# =========================
+# Java (Crawler API)
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Spring Boot / Maven
+# Ignora arquivos de compilação, mas mantém o wrapper do maven
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+!/.mvn/wrapper/maven-wrapper.properties
+
+# =========================
+# Configurações de IDE
+# =========================
+.idea/
+.vscode/
+*.iml
+*.iws
+*.classpath
+*.project
+*.settings/
+*.springBeans
+
+# =========================
+# Sistema Operacional
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
